@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>Calculadora de IMC</h1>
+        <div id="janela1">
+            <div class="linha">
+                <label for="input_peso">Seu peso(kg):</label>
+                <p><input type="text" id="input_peso"></p>
+            </div>
+            <div class="linha">
+                <label for="input_altura">Sua Altura(cm):</label>
+                <p><input type="text" id="input_altura"><button id="bt_calcular">Calcular</button></p>
+            </div>
+            <div class="linha">
+                <label for="input_imc">Seu IMC:</label>
+                <p><input type="text" id="input_imc"></p>
+            </div>
+        </div>
+        <div id="janela2">
+            <h3>Tabela de IMC</h3>
+            <table>
+                <tr>
+                    <th>Abaixo do Peso</th>
+                    <th>Saudável</th>
+                    <th>Acima do Peso</th>
+                    <th>Obeso</th>
+                </tr>
+                <tr>
+                    <td>Abaixo de 18.5</td>
+                    <td>18.5-24.9</td>
+                    <td>25.0-29.9</td>
+                    <td>30.0 e Acima</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
